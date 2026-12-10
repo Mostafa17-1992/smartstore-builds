@@ -1,0 +1,18 @@
+{
+  "storeId": "ST-1001",
+  "storeNameAr": "متجـــــــ زريعة ستوديو ــــــــر",
+  "storeNameEn": "Smart Elite 3D Store",
+  "boundUrl": "https://mostafa17-1992.github.io/smartstore-3d/web-github-pages/index.html?store=ST-1001",
+  "licenseKey": "ST10-01PRO-2026X-MF962-ELITE",
+  "maxProducts": 240,
+  "maxCategories": -1,
+  "features": [
+    "browse",
+    "quick_whatsapp_order",
+    "customer_login",
+    "customer_register",
+    "checkout",
+    "gm_full_dashboard",
+    "cloud_firestore_sync"
+  ]
+}
