@@ -14,7 +14,7 @@ import androidx.appcompat.app.AppCompatActivity
 
 /**
  * SmartStore 3D - Dedicated Store & GM Android App
- * Bound Store ID: ST-1001 (متجـــــــ زريعة ستوديو  ــــــــر )
+ * Bound Store ID: ST-1001 (المتجــــ SMART STORE ـــر الذكي)
  */
 class MainActivity : AppCompatActivity() {
     private lateinit var webView: WebView
